@@ -1,0 +1,8 @@
+Build me a Chrome extension (Manifest V3) called "Read Meter".
+
+On any article page it should:
+1. Show a thin amber progress bar at the very top of the page that fills up as I scroll down.
+2. Show the minutes left to read on the extension icon (the badge).
+3. When I click the icon, open a small popup with the word count, the total reading time and the minutes left.
+
+Use 230 words per minute. Keep it simple: plain JavaScript, no build step, no libraries. Make simple icons too. Then tell me how to load it in Chrome.

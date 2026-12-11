@@ -1,0 +1,30 @@
+body {
+  width: 220px;
+  margin: 0;
+  padding: 12px 14px;
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #292524;
+  background: #fffbeb;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #b45309;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #fde68a;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+#empty {
+  margin: 0;
+  color: #78716c;
+}

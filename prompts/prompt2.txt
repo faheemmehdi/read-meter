@@ -1,0 +1,1 @@
+It works on a normal article, but I found a bug. On sites that load the article a second or two after the page opens (the page says "Loading..." first), Read Meter shows nothing: no progress bar, no badge, and the popup says "No article found on this page." Please fix it.
